@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently  on my btech 1st year <br>i'm building my own projects <br>👯 I’m looking to collaborate on  <br>🌱 I’m currently doing projects to help my resume stronger and get nice <br>
+1. 🎓 **B.Tech Student (2025–Present)** passionate about technology and software development.<br><br>2. 💻 **Web Developer** with experience building portfolio and informational websites.<br><br>3. 📱 **Android Development Learner** using Android Studio to create mobile applications.<br><br>4. 🏆 **Hackathon Semi-Finalist** in my very first hackathon participation.<br><br>5. 🌐 **GitHub Active Developer** showcasing projects and continuous learning.<br><br>6. 📚 **DSA & Programming Enthusiast** focused on strengthening problem-solving skills.<br><br>7. 🚀 **Self-Learner** who enjoys exploring new technologies and building real-world projects.<br><br>8. 🎯 **Aspiring Software Engineer & Entrepreneur** aiming to create impactful digital solutions.<br><br>
 
 
 ## 🌐 Socials:
